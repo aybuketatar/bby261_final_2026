@@ -5,7 +5,7 @@ class MenuSistemi:
         print(f"\n{program_adi} programına hoş geldiniz!\n")
 
     @staticmethod
-    def menuOlustur(menu_map): # menu_map: {"Açıklama": fonksiyon_objesi, ...}
+    def menuOlustur(menu_map): 
         numbered_options = {}
         for i, (description, func_obj) in enumerate(menu_map.items(), 1):
             print(f"{i}. {description}")
@@ -40,3 +40,4 @@ class MenuSistemi:
                 print()
 
                 print("-- Menü ------")
+
